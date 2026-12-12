@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T23:30:22.011Z",
+  "checkedAt": "2026-12-12T22:10:42.103Z",
   "version": "1.3.1",
   "summary": {
     "total": 52,
@@ -17,7 +17,7 @@
         "mechanical keyboard"
       ],
       "status": "blocked",
-      "ms": 13708,
+      "ms": 22433,
       "rows": 0,
       "error": "amazon refuses requests from cloud/CI IP addresses (works from home connections)"
     },
@@ -29,7 +29,7 @@
         "naruto"
       ],
       "status": "ok",
-      "ms": 290,
+      "ms": 280,
       "rows": 3
     },
     {
@@ -40,7 +40,7 @@
         "monet"
       ],
       "status": "ok",
-      "ms": 228,
+      "ms": 258,
       "rows": 3
     },
     {
@@ -51,7 +51,7 @@
         "1706.03762"
       ],
       "status": "ok",
-      "ms": 263,
+      "ms": 224,
       "rows": 1
     },
     {
@@ -62,7 +62,7 @@
         "cs.LG"
       ],
       "status": "ok",
-      "ms": 269,
+      "ms": 232,
       "rows": 3
     },
     {
@@ -73,7 +73,7 @@
         "diffusion models"
       ],
       "status": "ok",
-      "ms": 462,
+      "ms": 404,
       "rows": 3
     },
     {
@@ -84,7 +84,7 @@
         "dog"
       ],
       "status": "blocked",
-      "ms": 320,
+      "ms": 145,
       "error": "brewery refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -95,7 +95,7 @@
         "margarita"
       ],
       "status": "ok",
-      "ms": 249,
+      "ms": 280,
       "rows": 3
     },
     {
@@ -104,7 +104,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 447,
+      "ms": 2741,
       "rows": 3
     },
     {
@@ -113,7 +113,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 430,
+      "ms": 196,
       "rows": 3
     },
     {
@@ -124,7 +124,7 @@
         "serde"
       ],
       "status": "ok",
-      "ms": 401,
+      "ms": 244,
       "rows": 3
     },
     {
@@ -136,7 +136,7 @@
         "ethereum"
       ],
       "status": "ok",
-      "ms": 107,
+      "ms": 86,
       "rows": 2
     },
     {
@@ -145,7 +145,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 237,
+      "ms": 219,
       "rows": 3
     },
     {
@@ -154,7 +154,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 378,
+      "ms": 475,
       "rows": 3
     },
     {
@@ -165,7 +165,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 37,
+      "ms": 82,
       "rows": 3
     },
     {
@@ -174,7 +174,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 44,
+      "ms": 135,
       "rows": 3
     },
     {
@@ -185,7 +185,7 @@
         "serendipity"
       ],
       "status": "blocked",
-      "ms": 66,
+      "ms": 155,
       "error": "dictionary refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -198,7 +198,7 @@
         "EUR"
       ],
       "status": "ok",
-      "ms": 404,
+      "ms": 416,
       "rows": 1
     },
     {
@@ -209,7 +209,7 @@
         "nodejs/node"
       ],
       "status": "ok",
-      "ms": 199,
+      "ms": 293,
       "rows": 3
     },
     {
@@ -220,7 +220,7 @@
         "nodejs/node"
       ],
       "status": "ok",
-      "ms": 205,
+      "ms": 318,
       "rows": 1
     },
     {
@@ -231,7 +231,7 @@
         "mcp server"
       ],
       "status": "ok",
-      "ms": 319,
+      "ms": 330,
       "rows": 3
     },
     {
@@ -240,7 +240,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 1539,
+      "ms": 846,
       "rows": 3
     },
     {
@@ -251,7 +251,7 @@
         "gitlab-runner"
       ],
       "status": "ok",
-      "ms": 1685,
+      "ms": 3608,
       "rows": 3
     },
     {
@@ -260,7 +260,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 210,
+      "ms": 346,
       "rows": 3
     },
     {
@@ -271,7 +271,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 213,
+      "ms": 303,
       "rows": 3
     },
     {
@@ -280,7 +280,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 199,
+      "ms": 283,
       "rows": 3
     },
     {
@@ -291,7 +291,7 @@
         "inception"
       ],
       "status": "blocked",
-      "ms": 12187,
+      "ms": 12274,
       "error": "www.imdb.com showed a bot check (\"403 Forbidden\") instead of the page. Run `sitewise browser start`, open www.imdb.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -302,7 +302,7 @@
         "8.8.8.8"
       ],
       "status": "ok",
-      "ms": 133,
+      "ms": 123,
       "rows": 1
     },
     {
@@ -313,7 +313,7 @@
         "radiohead"
       ],
       "status": "ok",
-      "ms": 286,
+      "ms": 228,
       "rows": 3
     },
     {
@@ -322,7 +322,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 173,
+      "ms": 434,
       "rows": 1
     },
     {
@@ -331,7 +331,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 317,
+      "ms": 627,
       "rows": 3
     },
     {
@@ -343,7 +343,7 @@
         "yellow"
       ],
       "status": "ok",
-      "ms": 471,
+      "ms": 416,
       "rows": 1
     },
     {
@@ -354,7 +354,7 @@
         "curry"
       ],
       "status": "ok",
-      "ms": 319,
+      "ms": 227,
       "rows": 3
     },
     {
@@ -365,7 +365,7 @@
         "radiohead"
       ],
       "status": "ok",
-      "ms": 602,
+      "ms": 5020,
       "rows": 3
     },
     {
@@ -374,9 +374,9 @@
       "mode": "api",
       "args": [],
       "status": "fail",
-      "ms": 18620,
-      "error": "api.nasa.gov did not respond within 15s. It may be slow or down. Run `sitewise doctor --adapters` to see which sites are affected.\nNASA's shared DEMO_KEY is rate-limited. Get a free key at https://api.nasa.gov and set NASA_API_KEY.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+nasa+apod&labels=broken-adapter&site=nasa&command=apod&version=1.3.1&error=api.nasa.gov+did+not+respond+within+15s.+It+may+be+slow+or+down.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.%0ANASA%27s+shared+DEMO_KEY+is+rate-limited.+Get+a+free+key+at+https%3A%2F%2Fapi.nasa.gov+and+set+NASA_API_KEY.&body=Command%3A+%60sitewise+nasa+apod%60%0APlatform%3A+linux+%2F+Node+22.23.5"
+      "ms": 13101,
+      "error": "api.nasa.gov is having trouble on its side (HTTP 503). Try again shortly. Run `sitewise doctor --adapters` to see which sites are affected.\nNASA's shared DEMO_KEY is rate-limited. Get a free key at https://api.nasa.gov and set NASA_API_KEY.",
+      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+nasa+apod&labels=broken-adapter&site=nasa&command=apod&version=1.3.1&error=api.nasa.gov+is+having+trouble+on+its+side+%28HTTP+503%29.+Try+again+shortly.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.%0ANASA%27s+shared+DEMO_KEY+is+rate-limited.+Get+a+free+key+at+https%3A%2F%2Fapi.nasa.gov+and+set+NASA_API_KEY.&body=Command%3A+%60sitewise+nasa+apod%60%0APlatform%3A+linux+%2F+Node+22.23.5"
     },
     {
       "site": "npm",
@@ -386,7 +386,7 @@
         "react"
       ],
       "status": "ok",
-      "ms": 598,
+      "ms": 226,
       "rows": 3
     },
     {
@@ -397,7 +397,7 @@
         "dune"
       ],
       "status": "ok",
-      "ms": 1108,
+      "ms": 252,
       "rows": 3
     },
     {
@@ -408,7 +408,7 @@
         "pikachu"
       ],
       "status": "ok",
-      "ms": 212,
+      "ms": 81,
       "rows": 1
     },
     {
@@ -417,7 +417,7 @@
       "mode": "browser",
       "args": [],
       "status": "blocked",
-      "ms": 12766,
+      "ms": 13003,
       "error": "www.producthunt.com showed a bot check (\"Just a moment...\") instead of the page. Run `sitewise browser start`, open www.producthunt.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -428,7 +428,7 @@
         "requests"
       ],
       "status": "ok",
-      "ms": 20,
+      "ms": 17,
       "rows": 1
     },
     {
@@ -437,7 +437,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 5183,
+      "ms": 7348,
       "rows": 3
     },
     {
@@ -448,7 +448,7 @@
         "rick"
       ],
       "status": "ok",
-      "ms": 76,
+      "ms": 104,
       "rows": 3
     },
     {
@@ -459,7 +459,7 @@
         "https://hnrss.org/frontpage"
       ],
       "status": "ok",
-      "ms": 7422,
+      "ms": 1219,
       "rows": 1
     },
     {
@@ -470,7 +470,7 @@
         "async await"
       ],
       "status": "ok",
-      "ms": 149,
+      "ms": 141,
       "rows": 3
     },
     {
@@ -481,7 +481,7 @@
         "portal"
       ],
       "status": "ok",
-      "ms": 880,
+      "ms": 1512,
       "rows": 3
     },
     {
@@ -499,7 +499,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 128,
+      "ms": 158,
       "rows": 3
     },
     {
@@ -510,7 +510,7 @@
         "severance"
       ],
       "status": "ok",
-      "ms": 323,
+      "ms": 386,
       "rows": 3
     },
     {
@@ -521,7 +521,7 @@
         "yeet"
       ],
       "status": "ok",
-      "ms": 83,
+      "ms": 214,
       "rows": 3
     },
     {
@@ -532,7 +532,7 @@
         "London"
       ],
       "status": "ok",
-      "ms": 490,
+      "ms": 570,
       "rows": 1
     },
     {
@@ -543,7 +543,7 @@
         "douglas adams"
       ],
       "status": "ok",
-      "ms": 261,
+      "ms": 217,
       "rows": 3
     },
     {
@@ -554,7 +554,7 @@
         "turing machine"
       ],
       "status": "ok",
-      "ms": 194,
+      "ms": 219,
       "rows": 3
     },
     {
@@ -565,7 +565,7 @@
         "Alan Turing"
       ],
       "status": "ok",
-      "ms": 16,
+      "ms": 94,
       "rows": 1
     },
     {
@@ -576,7 +576,7 @@
         "happy"
       ],
       "status": "ok",
-      "ms": 90,
+      "ms": 66,
       "rows": 3
     },
     {
@@ -587,7 +587,7 @@
         "orange"
       ],
       "status": "ok",
-      "ms": 50,
+      "ms": 89,
       "rows": 1
     },
     {
@@ -598,7 +598,7 @@
         "Europe/London"
       ],
       "status": "ok",
-      "ms": 469,
+      "ms": 501,
       "rows": 1
     },
     {
@@ -609,7 +609,7 @@
         "lofi"
       ],
       "status": "ok",
-      "ms": 2522,
+      "ms": 2819,
       "rows": 3
     }
   ]
