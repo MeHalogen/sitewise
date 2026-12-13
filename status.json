@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-12T22:10:42.103Z",
+  "checkedAt": "2026-12-13T21:37:09.254Z",
   "version": "1.3.1",
   "summary": {
     "total": 52,
-    "ok": 51,
-    "broken": 1,
+    "ok": 49,
+    "broken": 3,
     "blocked": 5,
     "skipped": 0
   },
@@ -17,7 +17,7 @@
         "mechanical keyboard"
       ],
       "status": "blocked",
-      "ms": 22433,
+      "ms": 19490,
       "rows": 0,
       "error": "amazon refuses requests from cloud/CI IP addresses (works from home connections)"
     },
@@ -29,7 +29,7 @@
         "naruto"
       ],
       "status": "ok",
-      "ms": 280,
+      "ms": 197,
       "rows": 3
     },
     {
@@ -40,7 +40,7 @@
         "monet"
       ],
       "status": "ok",
-      "ms": 258,
+      "ms": 400,
       "rows": 3
     },
     {
@@ -50,9 +50,10 @@
       "args": [
         "1706.03762"
       ],
-      "status": "ok",
-      "ms": 224,
-      "rows": 1
+      "status": "fail",
+      "ms": 31001,
+      "error": "export.arxiv.org did not respond within 15s. It may be slow or down. Run `sitewise doctor --adapters` to see which sites are affected.",
+      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+arxiv+abstract&labels=broken-adapter&site=arxiv&command=abstract&version=1.3.1&error=export.arxiv.org+did+not+respond+within+15s.+It+may+be+slow+or+down.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.&body=Command%3A+%60sitewise+arxiv+abstract+1706.03762%60%0APlatform%3A+linux+%2F+Node+22.23.5"
     },
     {
       "site": "arxiv",
@@ -62,8 +63,9 @@
         "cs.LG"
       ],
       "status": "ok",
-      "ms": 232,
-      "rows": 3
+      "ms": 14408,
+      "rows": 3,
+      "flaky": true
     },
     {
       "site": "arxiv",
@@ -72,9 +74,10 @@
       "args": [
         "diffusion models"
       ],
-      "status": "ok",
-      "ms": 404,
-      "rows": 3
+      "status": "fail",
+      "ms": 31001,
+      "error": "export.arxiv.org did not respond within 15s. It may be slow or down. Run `sitewise doctor --adapters` to see which sites are affected.",
+      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+arxiv+search&labels=broken-adapter&site=arxiv&command=search&version=1.3.1&error=export.arxiv.org+did+not+respond+within+15s.+It+may+be+slow+or+down.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.&body=Command%3A+%60sitewise+arxiv+search+diffusion+models%60%0APlatform%3A+linux+%2F+Node+22.23.5"
     },
     {
       "site": "brewery",
@@ -84,7 +87,7 @@
         "dog"
       ],
       "status": "blocked",
-      "ms": 145,
+      "ms": 290,
       "error": "brewery refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -95,7 +98,7 @@
         "margarita"
       ],
       "status": "ok",
-      "ms": 280,
+      "ms": 600,
       "rows": 3
     },
     {
@@ -104,7 +107,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 2741,
+      "ms": 735,
       "rows": 3
     },
     {
@@ -113,7 +116,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 196,
+      "ms": 432,
       "rows": 3
     },
     {
@@ -124,7 +127,7 @@
         "serde"
       ],
       "status": "ok",
-      "ms": 244,
+      "ms": 274,
       "rows": 3
     },
     {
@@ -136,7 +139,7 @@
         "ethereum"
       ],
       "status": "ok",
-      "ms": 86,
+      "ms": 47,
       "rows": 2
     },
     {
@@ -145,7 +148,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 219,
+      "ms": 202,
       "rows": 3
     },
     {
@@ -154,7 +157,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 475,
+      "ms": 341,
       "rows": 3
     },
     {
@@ -165,7 +168,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 82,
+      "ms": 168,
       "rows": 3
     },
     {
@@ -174,7 +177,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 135,
+      "ms": 190,
       "rows": 3
     },
     {
@@ -185,7 +188,7 @@
         "serendipity"
       ],
       "status": "blocked",
-      "ms": 155,
+      "ms": 176,
       "error": "dictionary refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -198,7 +201,7 @@
         "EUR"
       ],
       "status": "ok",
-      "ms": 416,
+      "ms": 749,
       "rows": 1
     },
     {
@@ -209,7 +212,7 @@
         "nodejs/node"
       ],
       "status": "ok",
-      "ms": 293,
+      "ms": 507,
       "rows": 3
     },
     {
@@ -220,7 +223,7 @@
         "nodejs/node"
       ],
       "status": "ok",
-      "ms": 318,
+      "ms": 404,
       "rows": 1
     },
     {
@@ -231,7 +234,7 @@
         "mcp server"
       ],
       "status": "ok",
-      "ms": 330,
+      "ms": 490,
       "rows": 3
     },
     {
@@ -240,7 +243,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 846,
+      "ms": 1736,
       "rows": 3
     },
     {
@@ -251,7 +254,7 @@
         "gitlab-runner"
       ],
       "status": "ok",
-      "ms": 3608,
+      "ms": 1756,
       "rows": 3
     },
     {
@@ -260,7 +263,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 346,
+      "ms": 245,
       "rows": 3
     },
     {
@@ -271,7 +274,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 303,
+      "ms": 223,
       "rows": 3
     },
     {
@@ -280,7 +283,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 283,
+      "ms": 215,
       "rows": 3
     },
     {
@@ -291,7 +294,7 @@
         "inception"
       ],
       "status": "blocked",
-      "ms": 12274,
+      "ms": 12396,
       "error": "www.imdb.com showed a bot check (\"403 Forbidden\") instead of the page. Run `sitewise browser start`, open www.imdb.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -302,7 +305,7 @@
         "8.8.8.8"
       ],
       "status": "ok",
-      "ms": 123,
+      "ms": 96,
       "rows": 1
     },
     {
@@ -313,7 +316,7 @@
         "radiohead"
       ],
       "status": "ok",
-      "ms": 228,
+      "ms": 309,
       "rows": 3
     },
     {
@@ -322,7 +325,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 434,
+      "ms": 314,
       "rows": 1
     },
     {
@@ -331,7 +334,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 627,
+      "ms": 545,
       "rows": 3
     },
     {
@@ -343,7 +346,7 @@
         "yellow"
       ],
       "status": "ok",
-      "ms": 416,
+      "ms": 744,
       "rows": 1
     },
     {
@@ -354,7 +357,7 @@
         "curry"
       ],
       "status": "ok",
-      "ms": 227,
+      "ms": 574,
       "rows": 3
     },
     {
@@ -365,7 +368,7 @@
         "radiohead"
       ],
       "status": "ok",
-      "ms": 5020,
+      "ms": 593,
       "rows": 3
     },
     {
@@ -374,7 +377,7 @@
       "mode": "api",
       "args": [],
       "status": "fail",
-      "ms": 13101,
+      "ms": 30462,
       "error": "api.nasa.gov is having trouble on its side (HTTP 503). Try again shortly. Run `sitewise doctor --adapters` to see which sites are affected.\nNASA's shared DEMO_KEY is rate-limited. Get a free key at https://api.nasa.gov and set NASA_API_KEY.",
       "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+nasa+apod&labels=broken-adapter&site=nasa&command=apod&version=1.3.1&error=api.nasa.gov+is+having+trouble+on+its+side+%28HTTP+503%29.+Try+again+shortly.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.%0ANASA%27s+shared+DEMO_KEY+is+rate-limited.+Get+a+free+key+at+https%3A%2F%2Fapi.nasa.gov+and+set+NASA_API_KEY.&body=Command%3A+%60sitewise+nasa+apod%60%0APlatform%3A+linux+%2F+Node+22.23.5"
     },
@@ -386,7 +389,7 @@
         "react"
       ],
       "status": "ok",
-      "ms": 226,
+      "ms": 179,
       "rows": 3
     },
     {
@@ -397,7 +400,7 @@
         "dune"
       ],
       "status": "ok",
-      "ms": 252,
+      "ms": 1368,
       "rows": 3
     },
     {
@@ -408,7 +411,7 @@
         "pikachu"
       ],
       "status": "ok",
-      "ms": 81,
+      "ms": 90,
       "rows": 1
     },
     {
@@ -417,7 +420,7 @@
       "mode": "browser",
       "args": [],
       "status": "blocked",
-      "ms": 13003,
+      "ms": 13099,
       "error": "www.producthunt.com showed a bot check (\"Just a moment...\") instead of the page. Run `sitewise browser start`, open www.producthunt.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -428,7 +431,7 @@
         "requests"
       ],
       "status": "ok",
-      "ms": 17,
+      "ms": 21,
       "rows": 1
     },
     {
@@ -437,7 +440,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 7348,
+      "ms": 345,
       "rows": 3
     },
     {
@@ -448,7 +451,7 @@
         "rick"
       ],
       "status": "ok",
-      "ms": 104,
+      "ms": 276,
       "rows": 3
     },
     {
@@ -459,7 +462,7 @@
         "https://hnrss.org/frontpage"
       ],
       "status": "ok",
-      "ms": 1219,
+      "ms": 2456,
       "rows": 1
     },
     {
@@ -470,7 +473,7 @@
         "async await"
       ],
       "status": "ok",
-      "ms": 141,
+      "ms": 413,
       "rows": 3
     },
     {
@@ -481,7 +484,7 @@
         "portal"
       ],
       "status": "ok",
-      "ms": 1512,
+      "ms": 881,
       "rows": 3
     },
     {
@@ -490,7 +493,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 14,
+      "ms": 20,
       "rows": 3
     },
     {
@@ -499,7 +502,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 158,
+      "ms": 1309,
       "rows": 3
     },
     {
@@ -510,7 +513,7 @@
         "severance"
       ],
       "status": "ok",
-      "ms": 386,
+      "ms": 466,
       "rows": 3
     },
     {
@@ -521,7 +524,7 @@
         "yeet"
       ],
       "status": "ok",
-      "ms": 214,
+      "ms": 341,
       "rows": 3
     },
     {
@@ -532,7 +535,7 @@
         "London"
       ],
       "status": "ok",
-      "ms": 570,
+      "ms": 786,
       "rows": 1
     },
     {
@@ -543,7 +546,7 @@
         "douglas adams"
       ],
       "status": "ok",
-      "ms": 217,
+      "ms": 278,
       "rows": 3
     },
     {
@@ -554,7 +557,7 @@
         "turing machine"
       ],
       "status": "ok",
-      "ms": 219,
+      "ms": 255,
       "rows": 3
     },
     {
@@ -565,7 +568,7 @@
         "Alan Turing"
       ],
       "status": "ok",
-      "ms": 94,
+      "ms": 411,
       "rows": 1
     },
     {
@@ -576,7 +579,7 @@
         "happy"
       ],
       "status": "ok",
-      "ms": 66,
+      "ms": 202,
       "rows": 3
     },
     {
@@ -587,7 +590,7 @@
         "orange"
       ],
       "status": "ok",
-      "ms": 89,
+      "ms": 21,
       "rows": 1
     },
     {
@@ -598,7 +601,7 @@
         "Europe/London"
       ],
       "status": "ok",
-      "ms": 501,
+      "ms": 838,
       "rows": 1
     },
     {
@@ -609,7 +612,7 @@
         "lofi"
       ],
       "status": "ok",
-      "ms": 2819,
+      "ms": 2357,
       "rows": 3
     }
   ]
