@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-18T12:46:11.481Z",
+  "checkedAt": "2026-12-19T12:06:41.287Z",
   "version": "1.3.1",
   "summary": {
-    "total": 53,
-    "ok": 48,
-    "broken": 5,
-    "blocked": 4,
+    "total": 52,
+    "ok": 51,
+    "broken": 1,
+    "blocked": 5,
     "skipped": 0
   },
   "results": [
@@ -16,9 +16,10 @@
       "args": [
         "mechanical keyboard"
       ],
-      "status": "ok",
-      "ms": 8505,
-      "rows": 3
+      "status": "blocked",
+      "ms": 21361,
+      "rows": 0,
+      "error": "amazon refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
       "site": "anime",
@@ -28,7 +29,7 @@
         "naruto"
       ],
       "status": "ok",
-      "ms": 601,
+      "ms": 280,
       "rows": 3
     },
     {
@@ -39,7 +40,7 @@
         "monet"
       ],
       "status": "ok",
-      "ms": 585,
+      "ms": 252,
       "rows": 3
     },
     {
@@ -50,7 +51,7 @@
         "1706.03762"
       ],
       "status": "ok",
-      "ms": 60,
+      "ms": 211,
       "rows": 1
     },
     {
@@ -61,7 +62,7 @@
         "cs.LG"
       ],
       "status": "ok",
-      "ms": 68,
+      "ms": 201,
       "rows": 3
     },
     {
@@ -72,8 +73,9 @@
         "diffusion models"
       ],
       "status": "ok",
-      "ms": 580,
-      "rows": 3
+      "ms": 9140,
+      "rows": 3,
+      "flaky": true
     },
     {
       "site": "brewery",
@@ -83,7 +85,7 @@
         "dog"
       ],
       "status": "blocked",
-      "ms": 145,
+      "ms": 214,
       "error": "brewery refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -94,7 +96,7 @@
         "margarita"
       ],
       "status": "ok",
-      "ms": 588,
+      "ms": 594,
       "rows": 3
     },
     {
@@ -103,7 +105,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 583,
+      "ms": 590,
       "rows": 3
     },
     {
@@ -112,7 +114,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 527,
+      "ms": 393,
       "rows": 3
     },
     {
@@ -123,7 +125,7 @@
         "serde"
       ],
       "status": "ok",
-      "ms": 517,
+      "ms": 381,
       "rows": 3
     },
     {
@@ -135,9 +137,8 @@
         "ethereum"
       ],
       "status": "ok",
-      "ms": 42,
-      "rows": 2,
-      "flaky": true
+      "ms": 335,
+      "rows": 2
     },
     {
       "site": "crypto",
@@ -145,7 +146,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 428,
+      "ms": 379,
       "rows": 3
     },
     {
@@ -154,7 +155,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 199,
+      "ms": 510,
       "rows": 3
     },
     {
@@ -165,7 +166,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 47,
+      "ms": 56,
       "rows": 3
     },
     {
@@ -174,7 +175,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 44,
+      "ms": 59,
       "rows": 3
     },
     {
@@ -185,7 +186,7 @@
         "serendipity"
       ],
       "status": "blocked",
-      "ms": 60,
+      "ms": 191,
       "error": "dictionary refuses requests from cloud/CI IP addresses (works from home connections)"
     },
     {
@@ -198,7 +199,7 @@
         "EUR"
       ],
       "status": "ok",
-      "ms": 64,
+      "ms": 223,
       "rows": 1
     },
     {
@@ -208,10 +209,9 @@
       "args": [
         "nodejs/node"
       ],
-      "status": "fail",
-      "ms": 11,
-      "error": "api.github.com refused the request (HTTP 403). The site may have started blocking automated clients. Run `sitewise doctor --adapters` to see which sites are affected.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+github+releases&labels=broken-adapter&site=github&command=releases&version=1.3.1&error=api.github.com+refused+the+request+%28HTTP+403%29.+The+site+may+have+started+blocking+automated+clients.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.&body=Command%3A+%60sitewise+github+releases+nodejs%2Fnode%60%0APlatform%3A+linux+%2F+Node+22.24.0"
+      "status": "ok",
+      "ms": 194,
+      "rows": 3
     },
     {
       "site": "github",
@@ -220,10 +220,9 @@
       "args": [
         "nodejs/node"
       ],
-      "status": "fail",
-      "ms": 16,
-      "error": "api.github.com refused the request (HTTP 403). The site may have started blocking automated clients. Run `sitewise doctor --adapters` to see which sites are affected.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+github+repo&labels=broken-adapter&site=github&command=repo&version=1.3.1&error=api.github.com+refused+the+request+%28HTTP+403%29.+The+site+may+have+started+blocking+automated+clients.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.&body=Command%3A+%60sitewise+github+repo+nodejs%2Fnode%60%0APlatform%3A+linux+%2F+Node+22.24.0"
+      "status": "ok",
+      "ms": 225,
+      "rows": 1
     },
     {
       "site": "github",
@@ -233,7 +232,7 @@
         "mcp server"
       ],
       "status": "ok",
-      "ms": 282,
+      "ms": 345,
       "rows": 3
     },
     {
@@ -242,7 +241,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 1451,
+      "ms": 1952,
       "rows": 3
     },
     {
@@ -253,7 +252,7 @@
         "gitlab-runner"
       ],
       "status": "ok",
-      "ms": 1586,
+      "ms": 1876,
       "rows": 3
     },
     {
@@ -262,7 +261,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 885,
+      "ms": 876,
       "rows": 3
     },
     {
@@ -273,7 +272,7 @@
         "rust"
       ],
       "status": "ok",
-      "ms": 271,
+      "ms": 922,
       "rows": 3
     },
     {
@@ -282,7 +281,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 1916,
+      "ms": 173,
       "rows": 3
     },
     {
@@ -293,7 +292,7 @@
         "inception"
       ],
       "status": "blocked",
-      "ms": 12160,
+      "ms": 12348,
       "error": "www.imdb.com showed a bot check (\"403 Forbidden\") instead of the page. Run `sitewise browser start`, open www.imdb.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -304,7 +303,7 @@
         "8.8.8.8"
       ],
       "status": "ok",
-      "ms": 129,
+      "ms": 122,
       "rows": 1
     },
     {
@@ -315,7 +314,7 @@
         "radiohead"
       ],
       "status": "ok",
-      "ms": 48,
+      "ms": 266,
       "rows": 3
     },
     {
@@ -324,7 +323,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 215,
+      "ms": 195,
       "rows": 1
     },
     {
@@ -333,7 +332,7 @@
       "mode": "browser",
       "args": [],
       "status": "ok",
-      "ms": 251,
+      "ms": 330,
       "rows": 3
     },
     {
@@ -345,7 +344,7 @@
         "yellow"
       ],
       "status": "ok",
-      "ms": 532,
+      "ms": 375,
       "rows": 1
     },
     {
@@ -356,7 +355,7 @@
         "curry"
       ],
       "status": "ok",
-      "ms": 395,
+      "ms": 203,
       "rows": 3
     },
     {
@@ -366,10 +365,9 @@
       "args": [
         "radiohead"
       ],
-      "status": "fail",
-      "ms": 1407,
-      "error": "musicbrainz.org is having trouble on its side (HTTP 502). Try again shortly. Run `sitewise doctor --adapters` to see which sites are affected.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+musicbrainz+artist&labels=broken-adapter&site=musicbrainz&command=artist&version=1.3.1&error=musicbrainz.org+is+having+trouble+on+its+side+%28HTTP+502%29.+Try+again+shortly.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.&body=Command%3A+%60sitewise+musicbrainz+artist+radiohead%60%0APlatform%3A+linux+%2F+Node+22.24.0"
+      "status": "ok",
+      "ms": 1525,
+      "rows": 3
     },
     {
       "site": "nasa",
@@ -377,9 +375,9 @@
       "mode": "api",
       "args": [],
       "status": "fail",
-      "ms": 23344,
-      "error": "api.nasa.gov did not respond within 15s. It may be slow or down. Run `sitewise doctor --adapters` to see which sites are affected.\nNASA's shared DEMO_KEY is rate-limited. Get a free key at https://api.nasa.gov and set NASA_API_KEY.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+nasa+apod&labels=broken-adapter&site=nasa&command=apod&version=1.3.1&error=api.nasa.gov+did+not+respond+within+15s.+It+may+be+slow+or+down.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.%0ANASA%27s+shared+DEMO_KEY+is+rate-limited.+Get+a+free+key+at+https%3A%2F%2Fapi.nasa.gov+and+set+NASA_API_KEY.&body=Command%3A+%60sitewise+nasa+apod%60%0APlatform%3A+linux+%2F+Node+22.24.0"
+      "ms": 28717,
+      "error": "api.nasa.gov is having trouble on its side (HTTP 503). Try again shortly. Run `sitewise doctor --adapters` to see which sites are affected.\nNASA's shared DEMO_KEY is rate-limited. Get a free key at https://api.nasa.gov and set NASA_API_KEY.",
+      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+nasa+apod&labels=broken-adapter&site=nasa&command=apod&version=1.3.1&error=api.nasa.gov+is+having+trouble+on+its+side+%28HTTP+503%29.+Try+again+shortly.+Run+%60sitewise+doctor+--adapters%60+to+see+which+sites+are+affected.%0ANASA%27s+shared+DEMO_KEY+is+rate-limited.+Get+a+free+key+at+https%3A%2F%2Fapi.nasa.gov+and+set+NASA_API_KEY.&body=Command%3A+%60sitewise+nasa+apod%60%0APlatform%3A+linux+%2F+Node+22.24.0"
     },
     {
       "site": "npm",
@@ -389,7 +387,7 @@
         "react"
       ],
       "status": "ok",
-      "ms": 775,
+      "ms": 435,
       "rows": 3
     },
     {
@@ -400,7 +398,7 @@
         "dune"
       ],
       "status": "ok",
-      "ms": 1394,
+      "ms": 1290,
       "rows": 3
     },
     {
@@ -411,7 +409,7 @@
         "pikachu"
       ],
       "status": "ok",
-      "ms": 32,
+      "ms": 53,
       "rows": 1
     },
     {
@@ -420,7 +418,7 @@
       "mode": "browser",
       "args": [],
       "status": "blocked",
-      "ms": 12589,
+      "ms": 12993,
       "error": "www.producthunt.com showed a bot check (\"Just a moment...\") instead of the page. Run `sitewise browser start`, open www.producthunt.com in that window and complete it once; headless and server environments are often blocked outright."
     },
     {
@@ -431,7 +429,7 @@
         "requests"
       ],
       "status": "ok",
-      "ms": 11,
+      "ms": 32,
       "rows": 1
     },
     {
@@ -440,7 +438,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 215,
+      "ms": 126,
       "rows": 3
     },
     {
@@ -451,7 +449,7 @@
         "rick"
       ],
       "status": "ok",
-      "ms": 31,
+      "ms": 62,
       "rows": 3
     },
     {
@@ -462,7 +460,7 @@
         "https://hnrss.org/frontpage"
       ],
       "status": "ok",
-      "ms": 1053,
+      "ms": 173,
       "rows": 1
     },
     {
@@ -473,7 +471,7 @@
         "async await"
       ],
       "status": "ok",
-      "ms": 135,
+      "ms": 129,
       "rows": 3
     },
     {
@@ -484,7 +482,7 @@
         "portal"
       ],
       "status": "ok",
-      "ms": 687,
+      "ms": 830,
       "rows": 3
     },
     {
@@ -493,7 +491,7 @@
       "mode": "api",
       "args": [],
       "status": "ok",
-      "ms": 15,
+      "ms": 16,
       "rows": 3
     },
     {
@@ -501,10 +499,9 @@
       "command": "random",
       "mode": "api",
       "args": [],
-      "status": "fail",
-      "ms": 21978,
-      "error": "Could not reach opentdb.com. Check your internet connection, then try again.",
-      "report": "https://github.com/MeHalogen/sitewise/issues/new?template=broken-adapter.yml&title=%5Bbroken%5D+trivia+random&labels=broken-adapter&site=trivia&command=random&version=1.3.1&error=Could+not+reach+opentdb.com.+Check+your+internet+connection%2C+then+try+again.&body=Command%3A+%60sitewise+trivia+random%60%0APlatform%3A+linux+%2F+Node+22.24.0"
+      "status": "ok",
+      "ms": 146,
+      "rows": 3
     },
     {
       "site": "tvmaze",
@@ -514,7 +511,7 @@
         "severance"
       ],
       "status": "ok",
-      "ms": 326,
+      "ms": 318,
       "rows": 3
     },
     {
@@ -525,7 +522,7 @@
         "yeet"
       ],
       "status": "ok",
-      "ms": 39,
+      "ms": 116,
       "rows": 3
     },
     {
@@ -536,7 +533,7 @@
         "London"
       ],
       "status": "ok",
-      "ms": 508,
+      "ms": 491,
       "rows": 1
     },
     {
@@ -547,7 +544,7 @@
         "douglas adams"
       ],
       "status": "ok",
-      "ms": 110,
+      "ms": 104,
       "rows": 3
     },
     {
@@ -558,7 +555,7 @@
         "turing machine"
       ],
       "status": "ok",
-      "ms": 150,
+      "ms": 163,
       "rows": 3
     },
     {
@@ -569,7 +566,7 @@
         "Alan Turing"
       ],
       "status": "ok",
-      "ms": 12,
+      "ms": 41,
       "rows": 1
     },
     {
@@ -580,7 +577,7 @@
         "happy"
       ],
       "status": "ok",
-      "ms": 13,
+      "ms": 65,
       "rows": 3
     },
     {
@@ -591,7 +588,7 @@
         "orange"
       ],
       "status": "ok",
-      "ms": 10,
+      "ms": 35,
       "rows": 1
     },
     {
@@ -602,7 +599,7 @@
         "Europe/London"
       ],
       "status": "ok",
-      "ms": 3475,
+      "ms": 500,
       "rows": 1
     },
     {
@@ -613,7 +610,7 @@
         "lofi"
       ],
       "status": "ok",
-      "ms": 2043,
+      "ms": 2108,
       "rows": 3
     }
   ]
